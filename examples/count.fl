@@ -1,0 +1,17 @@
+// 循环不变量让验证器能证明 result == n
+fn count_to(n: i32) -> i32
+    requires { n >= 0 && n <= 100000 }
+    ensures { result == n }
+{
+    let mut i = 0;
+    while i < n invariant { i >= 0 && i <= n } {
+        i = i + 1;
+    }
+    i
+}
+
+fn main() -> i32 {
+    print(count_to(10));
+    print(count_to(0));
+    return 0;
+}

@@ -1,0 +1,13 @@
+// 契约即证明：调用者必须证明 b > 0，函数体内才能安全地做除法
+fn div_checked(a: i32, b: i32) -> i32
+    requires { b > 0 }
+    ensures { result == a / b }
+{
+    a / b
+}
+
+fn main() -> i32 {
+    print(div_checked(17, 5));
+    print(div_checked(-7, 2));
+    return 0;
+}

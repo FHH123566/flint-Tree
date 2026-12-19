@@ -1,0 +1,7 @@
+// 会被拒绝：索引可能越界
+fn pick(i: i32) -> i32 {
+    let a = [1, 2, 3, 4];
+    a[i]
+}
+
+fn main() -> i32 { return pick(0); }

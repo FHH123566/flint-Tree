@@ -1,0 +1,6 @@
+// 会被拒绝：i32 加法可能溢出
+fn add(a: i32, b: i32) -> i32 {
+    a + b
+}
+
+fn main() -> i32 { return add(1, 2); }

@@ -1,0 +1,21 @@
+// 欧几里得算法：循环不变量 + 取模
+fn gcd(a: i32, b: i32) -> i32
+    requires { a > 0 && b > 0 }
+    ensures { result > 0 }
+{
+    let mut x = a;
+    let mut y = b;
+    while y > 0 invariant { x > 0 && y >= 0 } {
+        let t = x % y;
+        x = y;
+        y = t;
+    }
+    x
+}
+
+fn main() -> i32 {
+    print(gcd(48, 18));
+    print(gcd(17, 5));
+    print(gcd(100, 75));
+    return 0;
+}
