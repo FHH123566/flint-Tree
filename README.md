@@ -1,5 +1,7 @@
 [![test](https://github.com/FHH123566/flint-Tree/actions/workflows/test.yml/badge.svg)](https://github.com/FHH123566/flint-Tree/actions/workflows/test.yml)
 
+![Flint demo](assets/demo.gif)
+
 # Flint（燧石）· 轻量契约验证语言
 
 > 灵感来自 Anthropic 的 **Rattle**（Rust 风格依赖类型语言，2026 研究预览）。
